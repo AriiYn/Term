@@ -2,6 +2,7 @@
 
 namespace App\Http\Controllers;
 
+use App\Models\Berita;
 use Illuminate\Http\Request;
 
 class MasyarakatController extends Controller
@@ -11,7 +12,9 @@ class MasyarakatController extends Controller
      */
     public function index()
     {
-        return view('masyarakat.master');
+        $title = "TERMINAL | PONDOK CABE";
+        $berita = Berita::latest('created_at')->take(3)->get();
+        return view('masyarakat.master', compact('berita', 'title'));
     }
 
     /**
