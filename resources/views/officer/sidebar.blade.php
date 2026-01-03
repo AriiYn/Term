@@ -15,8 +15,42 @@
           <span>Data Petugas</span>
         </a>
       </li>
+      <li class="nav-item">
+        <a class="nav-link collapsed" href="/">
+          <i class="bi bi-check-square-fill"></i>
+          <span>Data Validasi</span>
+        </a>
+      </li>
 
     @elseif (auth()->user()->level == 'Petugas')
+
+    <li class="nav-item">
+      <a class="nav-link collapsed" href="/databus">
+        <i class="bi bi-bus-front"></i>
+        <span>Data Bus</span>
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link collapsed" href="/rekap">
+        <i class="bi bi-bookmark"></i>
+        <span>Data Rekap Bus</span>
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link collapsed" href="/datapenumpang">
+        <i class="bi bi-people"></i>
+        <span>Data Penumpang</span>
+      </a>
+    </li>
+
+    <li class="nav-item">
+      <a class="nav-link collapsed" href="/kelolaevent">
+        <i class="bi bi-file-bar-graph"></i>
+        <span>Data Event Tahunan</span>
+      </a>
+    </li>
 
     @endif
 

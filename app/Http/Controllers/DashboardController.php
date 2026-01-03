@@ -5,6 +5,10 @@ namespace App\Http\Controllers;
 use App\Models\User;
 use App\Models\Laporan;
 use App\Models\Berita;
+use App\Models\Bus;
+use App\Models\Event;
+use App\Models\Penumpang;
+use App\Models\Rekap;
 use Illuminate\Http\Request;
 
 class DashboardController extends Controller
@@ -17,7 +21,11 @@ class DashboardController extends Controller
         $jumlahPetugas = User::count(); // Menghitung jumlah record petugas
         $jumlahLaporan = Laporan::count(); // Menghitung jumlah record laporan
         $jumlahBerita = Berita::count(); // Menghitung jumlah record berita
-        return view('officer.master', compact('jumlahPetugas', 'jumlahLaporan', 'jumlahBerita'));
+        $jumlahBus = Bus::count(); // Menghitung jumlah record bus
+        $jumlahRekap = Rekap::count(); // Menghitung jumlah record rekap
+        $jumlahPenumpang = Penumpang::count(); //Menghitung jumlah record rekap
+        $jumlahEvent = Event::count();
+        return view('officer.master', compact('jumlahPetugas', 'jumlahLaporan', 'jumlahBerita', 'jumlahBus', 'jumlahRekap', 'jumlahPenumpang', 'jumlahEvent'));
     }
 
     /**

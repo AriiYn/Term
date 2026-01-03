@@ -1210,6 +1210,27 @@ h6 {
   }
 }
 
+   /* CSS untuk Kotak Statistik */
+   .small-box {
+    border-radius: 10px; /* Melengkungkan sudut kotak */
+    background-color: #007bff; /* Warna latar belakang biru */
+    color: #fff; /* Warna teks putih */
+}
+
+.small-box .inner {
+    padding: 5px; /* Ruang bantalan di dalam kotak */
+}
+
+.small-box .icon {
+    font-size: 45px; /* Ukuran ikon */
+    text-align: right;
+    padding-right: 15px;
+}
+
+.small-box .icon i {
+    color: #fff; /* Warna ikon putih */
+}
+
 /*--------------------------------------------------------------
 # Footer
 --------------------------------------------------------------*/

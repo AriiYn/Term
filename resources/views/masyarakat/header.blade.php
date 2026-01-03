@@ -26,6 +26,7 @@
 
   <!-- Template Main CSS File -->
   <link href="{{asset('FlexStart')}}/assets/css/style.css" rel="stylesheet">
+  <script src="{{ asset('https://cdn.jsdelivr.net/npm/chart.js') }}"></script>
 
   <!-- =======================================================
   * Template Name: FlexStart

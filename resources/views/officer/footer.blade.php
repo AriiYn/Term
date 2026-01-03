@@ -27,6 +27,12 @@
     <script src="{{asset('NiceAdmin')}}/assets/vendor/tinymce/tinymce.min.js"></script>
     <script src="{{asset('NiceAdmin')}}/assets/vendor/php-email-form/validate.js"></script>
 
+<script>
+    window.history.pushState(null, "", location.href);
+    window.onpopstate = function () {
+        window.history.pushState(null, "", location.href);
+    };
+</script>
     <!-- Template Main JS File -->
     <script src="{{asset('NiceAdmin')}}/assets/js/main.js"></script>
 

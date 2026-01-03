@@ -33,7 +33,8 @@ class LoginController extends Controller
         if (Auth::attempt($login)) {
             $request->session()->regenerate();
 
-            return redirect()->intended('/Dashboard');
+            return redirect()->intended('/Dashboard')->with('success', 'Login Berhasil')
+            ->header('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
         }
 
         return back()->with('loginError', 'Login gagal! Silahkan coba lagi');
@@ -55,9 +56,9 @@ class LoginController extends Controller
 
     }
 
-    public function logout()
+    public function logout(Request $request)
     {
         Auth::logout();
-        return redirect('/login');
+        return redirect()->intended('/')->with('logout', 'berhasil logaout');
     }
 }

@@ -42,7 +42,20 @@
           <li><a class="nav-link scrollto" href="#about">Profil</a></li>
           <li><a class="nav-link scrollto" href="#portfolio">Galeri</a></li>
           <li><a class="nav-link scrollto" href="#blog">Blog</a></li>
-          <li><a class="getstarted scrollto" href="/laporan">Laporan Pelayanan</a></li>
+          {{-- <li><a class="getstarted scrollto" href="/laporan">Laporan Pelayanan</a></li> --}}
+          <li class="dropdown"><a href="#"><span>Lainnya</span> <i class="bi bi-chevron-down"></i></a>
+            <ul>
+              <li><a href="/laporan">Laporan Pelayanan</a></li>
+              <li><a href="/daftar">Daftar Bis</a></li>
+              <li><a href="/event">Data Lebaran Dan Nataru</a></li>
+            </ul>
+          </li>
+          {{-- <li class="dropdown getstarted scrollto"><span><b>Lainnya</b></span> <i class="bi bi-chevron-down"></i></a>
+            <ul>
+              <li><a href="/laporan">Laporan Pelayanan</a></li>
+              <li><a href="/daftar">Daftar Bis</a></li>
+            </ul>
+          </li> --}}
         </ul>
         <i class="bi bi-list mobile-nav-toggle"></i>
       </nav><!-- .navbar -->
